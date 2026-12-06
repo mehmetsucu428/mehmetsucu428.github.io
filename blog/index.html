@@ -1,11 +1,15 @@
 ---
-title: Yazılar
-alt: /en/blog/
+layout: blog
+title: Blog
 ---
-<h1>Yazılar</h1>
-{% assign posts = site.posts | where: "lang", "tr" %}
-<ul class="post-list">
-  {% for post in posts %}
-  <li><time>{{ post.date | date: '%d.%m.%Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+<ul class="posts">
+  {% for post in site.posts %}
+  <li>
+    <time>{{ post.date | date: '%d.%m.%Y' }}</time>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p>{{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 180 }}</p>
+  </li>
+  {% else %}
+  <li class="empty">Henüz yazı yok.</li>
   {% endfor %}
 </ul>

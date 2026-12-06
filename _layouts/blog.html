@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Dr. Mehmet Sucu</title>
+  <meta name="description" content="{{ page.description | default: 'Dr. Mehmet Sucu · Blog' }}">
+  <link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}">
+</head>
+<body>
+  <header class="crumb">
+    <a href="{{ '/' | relative_url }}">Dr. Mehmet Sucu</a>
+    <span class="sep">/</span>
+    <a href="{{ '/blog/' | relative_url }}">Blog</a>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>2026 Tia Projesi</footer>
+</body>
+</html>
