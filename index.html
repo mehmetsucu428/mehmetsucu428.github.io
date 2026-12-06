@@ -1,0 +1,36 @@
+---
+alt: /en/
+---
+<h1>Dr. Mehmet Sucu</h1>
+<p class="lead">Tıbbi Biyokimya Uzmanı · Mobil Uygulama Geliştirici</p>
+
+<ul class="tags">
+  <li>Tıbbi Biyokimya</li>
+  <li>Mobil Uygulama Geliştirme</li>
+  <li>Tia Projesi</li>
+</ul>
+
+<h2>Hakkımda</h2>
+<p>
+  Tıbbi biyokimya uzmanıyım. Klinik laboratuvar çalışmalarının yanında iOS için
+  uygulama ve oyun geliştiriyorum.
+  <!-- Buraya kendinle ilgili 2-3 cümle daha ekleyebilirsin. -->
+</p>
+
+<h2>Projeler</h2>
+<p>
+  <strong>Tia Projesi</strong>: <!-- Tia Projesi'ni bir-iki cümleyle anlat. -->
+  Proje hakkında ayrıntılar yakında.
+</p>
+<p>
+  <strong>Mobil uygulamalar</strong>: Swift ve SwiftUI ile iOS uygulamaları ve oyunlar
+  geliştiriyorum. Uygulamalarımın gizlilik politikası ve destek sayfaları bu sitede yer alıyor.
+</p>
+
+<h2>Son yazılar</h2>
+{% assign posts = site.posts | where: "lang", "tr" %}
+<ul class="post-list">
+  {% for post in posts limit: 5 %}
+  <li><time>{{ post.date | date: '%d.%m.%Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>

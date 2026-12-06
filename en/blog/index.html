@@ -1,0 +1,11 @@
+---
+title: Blog
+alt: /blog/
+---
+<h1>Blog</h1>
+{% assign posts = site.posts | where: "lang", "en" %}
+<ul class="post-list">
+  {% for post in posts %}
+  <li><time>{{ post.date | date: '%d.%m.%Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>

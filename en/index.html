@@ -1,0 +1,36 @@
+---
+alt: /
+---
+<h1>Dr. Mehmet Sucu</h1>
+<p class="lead">Medical Biochemist · Mobile App Developer</p>
+
+<ul class="tags">
+  <li>Medical Biochemistry</li>
+  <li>Mobile App Development</li>
+  <li>Tia Project</li>
+</ul>
+
+<h2>About</h2>
+<p>
+  I am a medical biochemistry specialist. Alongside my clinical laboratory work,
+  I build apps and games for iOS.
+  <!-- Add 2-3 more sentences about yourself here. -->
+</p>
+
+<h2>Projects</h2>
+<p>
+  <strong>Tia Project</strong>: <!-- Describe the Tia Project in a sentence or two. -->
+  More details coming soon.
+</p>
+<p>
+  <strong>Mobile apps</strong>: I develop iOS apps and games with Swift and SwiftUI.
+  Privacy policy and support pages for my apps are hosted on this site.
+</p>
+
+<h2>Latest posts</h2>
+{% assign posts = site.posts | where: "lang", "en" %}
+<ul class="post-list">
+  {% for post in posts limit: 5 %}
+  <li><time>{{ post.date | date: '%d.%m.%Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>
