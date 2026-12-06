@@ -53,14 +53,13 @@
     h1 { font-size: 28px; font-weight: 600; letter-spacing: .01em; margin: 0 0 14px; }
     .line { margin: 4px 0; font-size: 17px; color: var(--muted); }
     .line.link { margin-top: 10px; }
-    .social { margin-top: 36px; }
+    .social { margin-top: 30px; }
     .social h2 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 12px; }
     .social ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: center; }
     footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 22px 20px 30px; }
       .topbar { display: flex; justify-content: space-between; align-items: center; padding: 18px 22px; font-size: 15px; }
     .topbar a { color: var(--muted); }
     .topbar a:hover { color: var(--accent); text-decoration: none; }
-    .contact { margin-top: 28px; }
   </style>
 </head>
 <body>
@@ -73,8 +72,19 @@
     <div class="monogram" aria-hidden="true">ms</div>
     <h1>Dr. Mehmet SUCU</h1>
     <p class="line">{{ page.subtitle1 }}</p>
-    <p class="line">{{ page.subtitle2 }}</p>
-    <p class="line link"><a href="https://www.tiaprojesi.com">{{ page.project }}</a></p>
+
+    <section class="social">
+      <h2>{{ page.subtitle2 }}</h2>
+      <ul>
+        <li><a href="https://apps.apple.com/developer/mehmet-sucu/id1570634910">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/developer?id=Tia+Projesi">Play Store</a></li>
+      </ul>
+    </section>
+
+    <section class="social">
+      <h2>{{ page.projects_title }}</h2>
+      <a href="https://www.tiaprojesi.com">{{ page.project }}</a>
+    </section>
 
     <section class="social">
       <h2>{{ page.social_title }}</h2>
