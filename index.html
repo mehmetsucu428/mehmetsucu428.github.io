@@ -1,36 +1,87 @@
 ---
-alt: /en/
+layout: null
 ---
-<h1>Dr. Mehmet Sucu</h1>
-<p class="lead">Tıbbi Biyokimya Uzmanı · Mobil Uygulama Geliştirici</p>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Mehmet SUCU</title>
+  <meta name="description" content="Tıbbi Biyokimya · Mobil Uygulama Geliştirme · Tia Projesi">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fcfcfa;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --line: #e5e5e0;
+      --accent: #2f6f5e;
+      --metal: linear-gradient(175deg, #5a5d66 0%, #1b1c22 38%, #3b3e47 55%, #0d0e12 100%);
+      --rim: #efe3cf;
+      --shadow: drop-shadow(0 6px 10px rgba(0,0,0,.25));
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141414; --text: #ececec; --muted: #9a9a9a; --line: #2a2a2a; --accent: #7cc4ae;
+        --metal: linear-gradient(175deg, #f4f1ea 0%, #a9a59c 40%, #e6e1d6 58%, #8d887e 100%);
+        --rim: #3a332a;
+        --shadow: drop-shadow(0 0 0 transparent);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      display: flex; flex-direction: column; min-height: 100vh; text-align: center;
+    }
+    main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
-<ul class="tags">
-  <li>Tıbbi Biyokimya</li>
-  <li>Mobil Uygulama Geliştirme</li>
-  <li>Tia Projesi</li>
-</ul>
+    .monogram {
+      font-family: "UnifrakturMaguntia", serif;
+      font-weight: 400;
+      font-size: clamp(120px, 30vw, 200px);
+      line-height: 1;
+      margin: 0 0 28px;
+      background: var(--metal);
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+      -webkit-text-stroke: 1.5px var(--rim);
+      filter: drop-shadow(0 0 1px var(--rim)) var(--shadow);
+    }
+    h1 { font-size: 28px; font-weight: 600; letter-spacing: .01em; margin: 0 0 14px; }
+    .line { margin: 4px 0; font-size: 17px; color: var(--muted); }
+    .line.link { margin-top: 10px; }
+    .social { margin-top: 36px; }
+    .social h2 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 12px; }
+    .social ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: center; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 22px 20px 30px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="monogram" aria-hidden="true">ms</div>
+    <h1>Dr. Mehmet SUCU</h1>
+    <p class="line">Tıbbi Biyokimya</p>
+    <p class="line">Mobil Uygulama Geliştirme</p>
+    <p class="line link"><a href="https://www.tiaprojesi.com">Tia Projesi</a></p>
 
-<h2>Hakkımda</h2>
-<p>
-  Tıbbi biyokimya uzmanıyım. Klinik laboratuvar çalışmalarının yanında iOS için
-  uygulama ve oyun geliştiriyorum.
-  <!-- Buraya kendinle ilgili 2-3 cümle daha ekleyebilirsin. -->
-</p>
+    <section class="social">
+      <h2>Sosyal medya hesapları</h2>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/mehmet-sucu-8a54913b3">LinkedIn</a></li>
+        <li><a href="https://x.com/mehmetsucu428">X</a></li>
+        <li><a href="https://www.instagram.com/mehmetsucu428">Instagram</a></li>
+        <li><a href="https://www.facebook.com/mehmetsucu428">Facebook</a></li>
+        <li><a href="https://www.tiktok.com/@mehmetsucu428">TikTok</a></li>
+      </ul>
+    </section>
+  </main>
 
-<h2>Projeler</h2>
-<p>
-  <strong>Tia Projesi</strong>: <!-- Tia Projesi'ni bir-iki cümleyle anlat. -->
-  Proje hakkında ayrıntılar yakında.
-</p>
-<p>
-  <strong>Mobil uygulamalar</strong>: Swift ve SwiftUI ile iOS uygulamaları ve oyunlar
-  geliştiriyorum. Uygulamalarımın gizlilik politikası ve destek sayfaları bu sitede yer alıyor.
-</p>
-
-<h2>Son yazılar</h2>
-{% assign posts = site.posts | where: "lang", "tr" %}
-<ul class="post-list">
-  {% for post in posts limit: 5 %}
-  <li><time>{{ post.date | date: '%d.%m.%Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-  {% endfor %}
-</ul>
+  <footer>2026 Tia Projesi</footer>
+</body>
+</html>
