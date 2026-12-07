@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'tr' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · Dr. Mehmet Sucu</title>
+  <meta name="description" content="{{ page.description | default: page.title }}">
+  <link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}">
+</head>
+<body>
+  {% if page.lang == 'en' %}{% assign home = '/en/' %}{% assign foot = '2026 Tia Project' %}{% else %}{% assign home = '/' %}{% assign foot = '2026 Tia Projesi' %}{% endif %}
+  <header class="crumb">
+    <a href="{{ home | relative_url }}">Dr. Mehmet Sucu</a>
+    <span class="sep">/</span>
+    <a href="{{ page.url | relative_url }}">{{ page.title }}</a>
+    {% if page.alt %}<a class="alt" href="{{ page.alt | relative_url }}">{{ page.alt_label }}</a>{% endif %}
+  </header>
+
+  <main>
+    <article class="post page">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer>{{ foot }}</footer>
+</body>
+</html>

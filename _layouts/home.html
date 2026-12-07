@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dr. Mehmet SUCU</title>
   <meta name="description" content="{{ page.subtitle1 }} · {{ page.subtitle2 }} · {{ page.project }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
   <style>
+    @font-face { font-family: "UnifrakturMaguntia"; src: url("{{ '/assets/fonts/unifrakturmaguntia-latin-400-normal.woff2' | relative_url }}") format("woff2"); font-display: swap; }
     :root {
       --bg: #fcfcfa;
       --text: #1d1d1f;
@@ -99,10 +97,10 @@
 
     <section class="social contact">
       <h2>{{ page.contact_title }}</h2>
-      <a href="mailto:mehmetsucu428@gmail.com">mehmetsucu428@gmail.com</a>
+      <a href="mailto:{{ page.email }}">{{ page.email }}</a>
     </section>
   </main>
 
-  <footer>{{ page.footer }}</footer>
+  <footer>{{ page.footer }} · <a href="{{ page.privacy_url | relative_url }}">{{ page.privacy_label }}</a></footer>
 </body>
 </html>
